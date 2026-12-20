@@ -27,7 +27,7 @@
      
 ### 5. Côté ATT&CK : dans quelle tactique la rangez-vous ? Deux tactiques sont possibles pour ce genre d'action : laquelle ici, et pourquoi ?
 
-  Reconaissance : le scan vient de l'extérieur, avant que l'attaquant ait un accès.
+  Reconaissance : le scan vient de l'extérieur, avant que l'attaquant ait un accès. (Dans ce cas c est celui la)
 
   Découverte : le scan part d'une machine déjà compromise à l'intérieur du réseau.
 
