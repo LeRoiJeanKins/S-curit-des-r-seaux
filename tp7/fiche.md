@@ -30,6 +30,19 @@
   Reconaissance : le scan vient de l'extérieur, avant que l'attaquant ait un accès. (Dans ce cas c est celui la)
 
   Découverte : le scan part d'une machine déjà compromise à l'intérieur du réseau.
+  
+## Partie 2
+
+| Parade | Tactique | Étape cassée |
+|---|---|---|
+| Authentification multifacteur | Harden | Connexion avec le mot de passe volé |
+| Désactivation des comptes inutilisés | Harden | Entrée par le vieux compte VPN |
+| Analyse des connexions inhabituelles | Detect | Connexion suspecte au VPN |
+| Segmentation du réseau | Isolate | Déplacement vers les systèmes importants |
+
+
+
+
 
 
 
